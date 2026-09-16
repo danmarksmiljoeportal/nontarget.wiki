@@ -2,7 +2,7 @@
 
 The Non-target Platform API is a REST API developed by Danmarks Miljøportal (DMP) for handling **non-target data** — raw analytical data files together with structured metadata and results describing non-target chemical analyses and cases.
 
-The platform was developed through a series of workshops with participants from the Danish EPA (Miljøstyrelsen), the Danish Centre for Environment and Energy, the Geological Survey of Denmark and Energy (GEUS), and the University of Copenhagen (KU), building on learnings from the GANDALF project.
+The platform was developed through a series of workshops with participants from the Danish EPA (Miljøstyrelsen), the Danish Centre for Environment and Energy, the Geological Survey of Denmark and Energy (GEUS), and the University of Copenhagen (KU), building on learnings from the GANDALF & Aquaplexus projects.
 
 ### What can I do with this API?
 
