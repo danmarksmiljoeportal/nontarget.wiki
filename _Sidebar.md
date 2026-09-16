@@ -1,6 +1,6 @@
 # Introduction
 * [Home][home]
-* [Introduction][introduction]
+* [Introduction][intro]
 * [Solution Architecture][solution]
 * [Glossary][glossary]
 # User Management
