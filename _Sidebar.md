@@ -4,7 +4,7 @@
 * [Solution Architecture][solution]
 * [Glossary][glossary]
 # User Management
-* [User Management][usermanagement]
+* [Overview][usermanagement]
 * [Authentification][auth]
 # Datamodel
 * [Overview][datamodel]
