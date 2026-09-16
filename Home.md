@@ -17,7 +17,7 @@ The platform was developed through a series of workshops with participants from 
 
 | I want to... | Go to |
 |---|---|
-| Understand how the system is built | [Solution Architecture](#wiki-solution-architecture) |
+| Understand how the system is built | [Solution Architecture](#wiki-Solution-Architecture) |
 | Understand the data structure | [Data Model Overview](#wiki-page-data-model-overview) |
 | Get access / authenticate | *Authentication & Access* — **[PLACEHOLDER]** |
 | See example API calls | *Usage Examples* — **[PLACEHOLDER]** |
