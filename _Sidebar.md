@@ -1,1 +1,1 @@
-TEST
+_Sidebar.Solution Architecture
