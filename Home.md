@@ -1,5 +1,3 @@
-# THIS ENTIRE WIKI STRUCTURE IS **WORK IN PROGRESS**
-
 ## Non-target Platform API
 
 The Non-target Platform API is a REST API developed by Danmarks Miljøportal (DMP) for handling **non-target data** — raw analytical data files together with structured metadata and results describing non-target chemical analyses and cases.
@@ -21,7 +19,3 @@ The platform was developed through a series of workshops with participants from 
 | Understand the data structure | [Data Model Overview](Data-Model-Overview) |
 | Get access / authenticate | *Authentication & Access* — **[PLACEHOLDER]** |
 | See example API calls | *Usage Examples* — **[PLACEHOLDER]** |
-
-### Status
-
-This documentation currently covers the solution architecture and data model. Authentication/authorization and concrete request/response examples are being added — see the placeholder pages linked above.
