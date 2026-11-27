@@ -1,16 +1,8 @@
-**[PLACEHOLDER — struktur sat op, indhold udfyldes senere]**
+The full endpoint reference (methods, URLs, request and response schemas) is published as Swagger / OpenAPI:
 
-Denne side (eller sæt af sider) skal indeholde den konkrete endpoint-reference for REST API'et, fx opdelt per objekt:
+| Environment | Swagger |
+|---|---|
+| Test | [https://non-target.test.miljoeportal.dk/api/swagger](https://non-target.test.miljoeportal.dk/api/swagger) |
+| Production | [https://non-target.miljoeportal.dk/api/swagger](https://non-target.miljoeportal.dk/api/swagger) |
 
-- `Case` — endpoints til CRUD
-- `Sample` — endpoints til CRUD
-- `Run` — endpoints til CRUD, inkl. upload af rå datafiler
-- `ProcessedData` — endpoints til CRUD
-- `SampleCompound` — endpoints til CRUD
-- Endpoints til opslag/administration af **structured lists** (inkl. StanCode-synkroniserede lister)
-
-For hvert endpoint bør det som minimum fremgå:
-- HTTP-metode og URL
-- Request-body/parametre (og hvilke felter der er obligatoriske, jf. datamodel-siderne)
-- Eksempel på response
-- Fejlkoder
+For a walkthrough of the most common calls, see [Usage Examples](Usage-Examples). For error codes, see [Authentication & Access](Authentication-&-Access#errors).
