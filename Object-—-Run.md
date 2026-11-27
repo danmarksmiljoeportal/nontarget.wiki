@@ -12,4 +12,4 @@ Examination of a sample using a specific analytic method.
 | `AcquisitionTime`* | TimeStamp | Time of acquisition | — |
 | `DilutionFactor`* | Float | Level of dilution | Default value is 1. Must be strictly positive |
 | `InstrumentCode` | String (free text) | Names and/or serial numbers, mainly for future reference | — |
-| `FileReferences` | String/identifier | Reference to the relevant raw data files | No metadata about the files themselves is stored here — see [Solution Architecture](#wiki-page-solution-architecture) for how files are stored |
+| `FileReferences` | String/identifier | Reference to the relevant raw data files | Files are uploaded separately and stored in Blob Storage — see [Usage Examples](Usage-Examples) |

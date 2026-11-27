@@ -1,11 +1,11 @@
 ## Purpose
 
-Danmarks Miljøportal was asked to help develop a simple solution for handling non-target data. The solution exposes an API and provides storage support for both large raw data files and simple results/metadata describing non-target data and/or cases.
+Danmarks Miljøportal was asked to develop a simple solution for storing non-target data: large raw data files plus simple metadata and results.
 
 ## Prerequisites
 
 - The API uses a **simple metadata model**. Essential metadata *not* described in the data model can be retrieved via the **StanLab API**.
-- Access to the API is restricted through the **Danish Environmental Portal's user-management system**. (See *Authentication & Access* — **[PLACEHOLDER]**)
+- Access to the API is restricted through the **Danish Environmental Portal's user-management system**. (See [Authentication & Access](Authentication-&-Access))
 
 ## Functional requirements
 

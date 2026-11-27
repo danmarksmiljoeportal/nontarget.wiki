@@ -11,9 +11,4 @@ The platform is a relatively simple architecture combining a REST API, a relatio
 | Files | Azure Storage Account | Stores large raw data files referenced from `Run` objects |
 | StanCode Sync | Azure Function | Synchronizes StanCode lists into the database, ensuring structured-list fields use approved, standardized values |
 
-## How it fits together
-
-1. Clients call the REST API to create/read/update/delete Case, Sample, Run, ProcessedData, and SampleCompound records.
-2. Structured/entity data is persisted in the PostgreSQL database.
-3. Large raw data files (referenced by `Run.FileReferences`) are stored separately in Azure Blob Storage — metadata about the files themselves is *not* stored.
-4. An Azure Function periodically syncs relevant **StanCode** lists into the database, so that structured-list fields across the data model stay aligned with the shared national code lists.
+Files are uploaded through the API and downloaded through time-limited links directly from Blob Storage.
