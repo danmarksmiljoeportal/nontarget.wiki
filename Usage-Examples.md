@@ -7,15 +7,15 @@ This page walks through a simple, complete example:
 5. [Create ProcessedData and SampleCompound](#5-create-processeddata-and-samplecompound)
 6. [Read from the API and download a file](#6-read-from-the-api-and-download-a-file)
 
-The examples use `curl` and `jq` in a bash shell, but any HTTP client works. Swagger UI (`<API base URL>/swagger`) can also be used to try every call.
+The examples use `curl` and `jq` in a bash shell against the **test** environment, but any HTTP client works. Every call can also be tried in [Swagger](https://non-target.test.miljoeportal.dk/api/swagger).
 
 ## 1. Get access
 
 Request Client Credentials with **both** the Data Owner and the Data Contributor role, as described in [Authentication & Access](Authentication-&-Access). Then fetch a token:
 
 ```bash
-API="<API base URL>"     # received together with your Client Credentials
-IDP="https://log-in.test.miljoeportal.dk"
+API="https://non-target.test.miljoeportal.dk/api"   # prod: https://non-target.miljoeportal.dk/api
+IDP="https://log-in.test.miljoeportal.dk"            # prod: https://log-in.miljoeportal.dk
 
 TOKEN=$(curl -s -X POST "$IDP/runtime/oauth2/token.idp" \
   -H "Content-Type: application/x-www-form-urlencoded" \

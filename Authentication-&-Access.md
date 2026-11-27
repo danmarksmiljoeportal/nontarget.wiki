@@ -43,16 +43,14 @@ What each role allows, and how ownership and contributors work, is described in 
 
 ## Environments
 
-DMP has two IDP servers. Client Credentials issued for one cannot be used with the other.
+Client Credentials issued for one environment cannot be used with the other.
 
-| Environment | IDP | Token endpoint |
-|---|---|---|
-| Test | `https://log-in.test.miljoeportal.dk` | `https://log-in.test.miljoeportal.dk/runtime/oauth2/token.idp` |
-| Production | `https://log-in.miljoeportal.dk` | `https://log-in.miljoeportal.dk/runtime/oauth2/token.idp` |
+| Environment | API | Swagger | Token endpoint |
+|---|---|---|---|
+| Test | `https://non-target.test.miljoeportal.dk/api` | [Swagger (test)](https://non-target.test.miljoeportal.dk/api/swagger) | `https://log-in.test.miljoeportal.dk/runtime/oauth2/token.idp` |
+| Production | `https://non-target.miljoeportal.dk/api` | [Swagger (prod)](https://non-target.miljoeportal.dk/api/swagger) | `https://log-in.miljoeportal.dk/runtime/oauth2/token.idp` |
 
-The OpenID configuration (all endpoints) is published at `<IDP>/runtime/oauth2/.well-known/openid-configuration`.
-
-The API base URL for each environment is sent together with your Client Credentials. Each API also exposes a Swagger UI at `<API base URL>/swagger` where you can try the endpoints.
+The OpenID configuration (all IDP endpoints) is published at `https://log-in[.test].miljoeportal.dk/runtime/oauth2/.well-known/openid-configuration`.
 
 ## Getting an access token
 
